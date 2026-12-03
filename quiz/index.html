@@ -16,13 +16,8 @@
     n.callMethod.apply(n,arguments):n.queue.push(arguments)};
     if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
     n.queue=[];
-    // O script da Meta carrega depois que a página aparece (LCP mais rápido). Até lá, a fila guarda os eventos.
-    var go=function(){if(t)return;t=b.createElement(e);t.async=!0;
-    t.src=v;s=b.getElementsByTagName(e)[0];
-    s.parentNode.insertBefore(t,s)};
-    if(b.readyState==='complete')setTimeout(go,1200);else f.addEventListener('load',function(){setTimeout(go,1200)});
-    ['touchstart','click','keydown'].forEach(function(k){f.addEventListener(k,go,{once:true,passive:true})});
-    setTimeout(go,4000)}(window, document,'script',
+    t=b.createElement(e);t.async=!0;t.src=v;
+    s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window, document,'script',
     'https://connect.facebook.net/en_US/fbevents.js');
     fbq('init', '1121235693689365');
     fbq('track', 'PageView');

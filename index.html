@@ -9,28 +9,26 @@
   <title>Preço Certo | Descubra quanto cobrar por cada marmita</title>
   <!-- Versão da página: sem parâmetro ou ?v=direta = direta; ?v=quiz = mostra as entradas do diagnóstico. Só a URL decide (nada fica guardado na sessão). -->
   <script>try{sessionStorage.removeItem('pc_variant');}catch(e){}try{if(new URLSearchParams(location.search).get('v')==='quiz')document.documentElement.className+=' v-quiz';}catch(e){}</script>
-  <link rel="preload" as="image" href="assets/demonstracao-capa-calculadora.23964df41b92.webp" fetchpriority="high">
-  <link rel="preload" as="font" href="assets/bitter-latin.0efe0fbe6068.woff2" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/styles.5d16938fff0f.css">
-  <!-- Meta Pixel Code -->
+  <link rel="preconnect" href="https://connect.facebook.net">
+  <link rel="preconnect" href="https://www.facebook.com">
+  <!-- Meta Pixel Code: logo no início e assíncrono (não trava a página). O PageView sai assim que o script da Meta chega,
+       sem esperar a página terminar de carregar: quem sai cedo também conta como visualização da página. -->
   <script>
     !function(f,b,e,v,n,t,s)
     {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
     n.callMethod.apply(n,arguments):n.queue.push(arguments)};
     if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-    n.queue=[];
-    // O script da Meta carrega depois que a página aparece (LCP mais rápido). Até lá, a fila guarda os eventos.
-    var go=function(){if(t||/^(localhost|127\.0\.0\.1)?$/.test(location.hostname))return;t=b.createElement(e);t.async=!0;
-    t.src=v;s=b.getElementsByTagName(e)[0];
-    s.parentNode.insertBefore(t,s)};
-    if(b.readyState==='complete')setTimeout(go,1200);else f.addEventListener('load',function(){setTimeout(go,1200)});
-    ['touchstart','click','keydown'].forEach(function(k){f.addEventListener(k,go,{once:true,passive:true})});
-    setTimeout(go,4000)}(window, document,'script',
+    n.queue=[];if(/^(localhost|127\.0\.0\.1)?$/.test(location.hostname))return;
+    t=b.createElement(e);t.async=!0;t.src=v;
+    s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window, document,'script',
     'https://connect.facebook.net/en_US/fbevents.js');
     fbq('init', '1121235693689365');
     fbq('track', 'PageView');
   </script>
   <!-- End Meta Pixel Code -->
+  <link rel="preload" as="image" href="assets/demonstracao-capa-calculadora.23964df41b92.webp" fetchpriority="high">
+  <link rel="preload" as="font" href="assets/bitter-latin.0efe0fbe6068.woff2" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/styles.5d16938fff0f.css">
   <!-- Same UTMify configuration as the supplied page, without obfuscation. -->
 <script src="https://cdn.utmify.com.br/scripts/utms/latest.js" async data-utmify-prevent-xcod-sck data-utmify-prevent-subids></script>
 <style>
@@ -363,7 +361,7 @@ Custo por marmita: R$ 18,60
   </main>
   <footer><div class="wrap"><div><strong style="color:#fff">Preço Certo</strong><p style="margin:5px 0 0">Ferramenta online para precificação de marmitas.</p></div><div><a href="quiz/index.html" data-quizlink data-v="quiz">Diagnóstico gratuito</a><p style="margin:7px 0 0">Exemplos e simulações não são garantia de resultado financeiro.</p></div></div></footer>
   <div class="mobile-sticky" id="mobile-sticky"><a class="btn" href="https://pay.cakto.com.br/35dgsa8_1077031" data-checkout="sticky">DESCOBRIR QUANTO COBRAR · R$ 29,99</a><div class="tiny">Pix ou cartão · acesso logo após pagar</div></div>
-  <script src="assets/site.33ceb9d22034.js" defer></script>
+  <script src="assets/site.5005d1f91513.js" defer></script>
 
   <script>
   (function(){
