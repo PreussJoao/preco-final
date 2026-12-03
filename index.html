@@ -9,23 +9,6 @@
   <title>Preço Certo | Descubra quanto cobrar por cada marmita</title>
   <!-- Versão da página: sem parâmetro ou ?v=direta = direta; ?v=quiz = mostra as entradas do diagnóstico. Só a URL decide (nada fica guardado na sessão). -->
   <script>try{sessionStorage.removeItem('pc_variant');}catch(e){}try{if(new URLSearchParams(location.search).get('v')==='quiz')document.documentElement.className+=' v-quiz';}catch(e){}</script>
-  <link rel="preconnect" href="https://connect.facebook.net">
-  <link rel="preconnect" href="https://www.facebook.com">
-  <!-- Meta Pixel Code: logo no início e assíncrono (não trava a página). O PageView sai assim que o script da Meta chega,
-       sem esperar a página terminar de carregar: quem sai cedo também conta como visualização da página. -->
-  <script>
-    !function(f,b,e,v,n,t,s)
-    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-    n.queue=[];if(/^(localhost|127\.0\.0\.1)?$/.test(location.hostname))return;
-    t=b.createElement(e);t.async=!0;t.src=v;
-    s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window, document,'script',
-    'https://connect.facebook.net/en_US/fbevents.js');
-    fbq('init', '1121235693689365');
-    fbq('track', 'PageView');
-  </script>
-  <!-- End Meta Pixel Code -->
   <link rel="preload" as="image" href="assets/demonstracao-capa-calculadora.23964df41b92.webp" fetchpriority="high">
   <link rel="preload" as="font" href="assets/bitter-latin.0efe0fbe6068.woff2" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/styles.5d16938fff0f.css">
@@ -139,6 +122,21 @@
 @media(max-width:700px){.ferr-painel{grid-template-columns:1fr;gap:14px;padding:16px}.janela{max-height:380px}}
 @media(min-width:701px){.ferr-botoes{grid-template-columns:repeat(4,1fr)}}
 </style>
+  <!-- Meta Pixel Code: carrega assim que o CSS chega (não atrasa o texto) e não espera a página terminar de carregar,
+       então quem sai cedo também conta como visualização da página. -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];if(/^(localhost|127\.0\.0\.1)?$/.test(location.hostname))return;
+    t=b.createElement(e);t.async=!0;t.src=v;
+    s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1121235693689365');
+    fbq('track', 'PageView');
+  </script>
+  <!-- End Meta Pixel Code -->
 </head>
 <body class="page-lp">
   <header class="site-header">
